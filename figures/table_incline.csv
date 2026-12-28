@@ -1,0 +1,12 @@
+configuration,m_fit,sigma,m_scale,b,sigma,theta,sigma
+Cart,0.229,0.002,0.236,-0.147,0.008,3.75,0.20
+Cart + 250 g,0.486,0.002,0.489,-0.345,0.006,4.15,0.07
+Cart + 500 g,0.739,0.002,0.743,-0.510,0.008,4.03,0.07
+Cart + 750 g,0.992,0.004,0.997,-0.695,0.020,4.10,0.12
+
+method,theta,sigma
+goniometer,4.0,0.5
+h/l (h = 9.3 cm; l = 127 cm),4.20,0.05
+static force F = 0.158 N,3.91,
+free motion,3.67,0.08
+intercept vs mass,4.04,0.04
